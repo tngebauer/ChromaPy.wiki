@@ -3,9 +3,11 @@
 ### getConnectedDevices
 returns a list of all connected Chroma-devices.
 
-Example:`Chroma.getConnectedDevices() #returns ['ORNATA_CHROMA', 'MAMBA_CHROMA_TE', 'FIREFLY_CHROMA']`
+Example:
+`Chroma.getConnectedDevices() #returns ['ORNATA_CHROMA', 'MAMBA_CHROMA_TE', 'FIREFLY_CHROMA']`
 
 ### setColor
 sets all LED-Grids to one color. It takes one color as an argument.
 
-Example:`Chroma.setColor(RED) or Chroma.setColor((255,0,0)) //RGB for RED`
+Example:
+`Chroma.setColor(RED) or Chroma.setColor((255,0,0)) //RGB for RED`
