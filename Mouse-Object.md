@@ -84,12 +84,13 @@ Example:
 
 sets the Mouse to Breathing.
 
-Usage: `setBreathing(Color)`
+Usage: `setBreathing(mode,Color1,Color2)`
 
+Mode: 1 - two colors, 0 - random colors
 
 Example:
 
-`Mouse.setBreathing(GREEN)`
+`Mouse.setBreathing(1,RED,GREEN) or Mouse.setBreathing(0,0,0)`
 
 ### setWave
 
