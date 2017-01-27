@@ -36,7 +36,7 @@ Example:
 sets a specific row of keys of the Keyboard-LED-Grid to one color.
 
 
-Usage: setbyRow(Row, Color)
+Usage: `setbyRow(Row, Color)`
 
 
 Example:
@@ -48,7 +48,7 @@ Example:
 
 sets a specific key of the Keyboard-LED-Grid to one color.
 
-Usage: setbyGrid(X, Y, Color)
+Usage: `setbyGrid(X, Y, Color)`
 
 
 Example:
@@ -60,7 +60,7 @@ Example:
 
 clears the Keyboard-LED-Grid.
 
-Usage: clearGrid()
+Usage: `clearGrid()`
 
 
 Example:
@@ -72,7 +72,7 @@ Example:
 
 applies the Keyboard-LED-Grid to the Keyboard.
 
-Usage: applyGrid()
+Usage: `applyGrid()`
 
 
 Example:
@@ -84,7 +84,7 @@ Example:
 
 sets the Keyboard to Breathing.
 
-Usage: setBreathing(mode, Color1, Color2)
+Usage: `setBreathing(mode, Color1, Color2)`
 
 Mode: 1 - Two defined colors, 2 - random colors 
 
@@ -97,7 +97,7 @@ Example:
 
 sets the Keyboard to Reactive. 
 
-Usage: setReactive(duration,Color)
+Usage: `setReactive(duration,Color)`
 
 Duration: 1 - short, 2 - medium, 3 -long
 
@@ -110,7 +110,7 @@ Example:
 
 sets the Keyboard to Wave. 
 
-Usage: setWave(direction)
+Usage: `setWave(direction)`
 
 Direction: 1 - left to right, 2 - right to left
 
@@ -123,7 +123,7 @@ Example:
 
 resets the current Chroma-Effect.
 
-Usage: resetEffect()
+Usage: `resetEffect()`
 
 Example:
 
