@@ -84,13 +84,13 @@ Example:
 
 sets the Keypad to Breathing.
 
-Usage: `setBreathing(mode, Color1, Color2)`
+Usage: `setBreathing(Color)`
 
-Mode: 1 - Two defined colors, 2 - random colors 
+
 
 Example:
 
-`Keypad.setBreathing(1,RED,GREEN) or Keypad.setBreathing(0,0,0)`
+`Keypad.setBreathing(GREEN)`
 
 
 ### setReactive
