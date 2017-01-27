@@ -1,7 +1,7 @@
-# How to import ChromaPy:
+## How to import ChromaPy:
 
-## 32bit
+### 32bit
 `import ChromaPy32 as Chroma`
 
-## 64bit
+### 64bit
 `import ChromaPy64 as Chroma`
