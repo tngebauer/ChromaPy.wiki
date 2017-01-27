@@ -60,12 +60,13 @@ Example:
 
 sets the Mousepad to Breathing.
 
-Usage: `setBreathing(Color)`
+Usage: ` Usage: setBreathing(mode,Color1,Color2)`
 
+Mode: 1 - two colors, 0 - random colors
 
 Example:
 
-`Mousepad.setBreathing(RED)`
+`Mousepad.setBreathing(1,RED,GREEN) or Mousepad.setBreathing(0,0,0)`
 
 
 
