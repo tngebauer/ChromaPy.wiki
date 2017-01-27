@@ -132,7 +132,7 @@ Example:
 
 ## Constants:
 
-## MaxColumn 
+### MaxColumn 
 
 Maximum columns of the Keyboard-LED-Grid. Hint: Use this as iteration borders.
 
@@ -140,7 +140,7 @@ Example:
 
 `Keyboard.MaxColumn`
 
-## MaxLED
+### MaxLED
 
 Maximum LEDs of the Keyboard-LED-Grid. Hint: Use this as iteration borders.
 
@@ -148,7 +148,7 @@ Example:
 
 `Keyboard.MaxLED`
 
-## MaxROW
+### MaxROW
 
 Maximum rows of the Keyboard-LED-Grid. Hint: Use this as iteration borders.
 
