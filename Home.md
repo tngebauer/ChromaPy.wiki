@@ -27,3 +27,6 @@ For the download visit:
 
 
 [How to use ChromaPy with a Chroma Headset](https://github.com/Vaypron/ChromaPy/wiki/Headset-Object)
+
+
+[How to use ChromaPy with a Xioami Yeelight](https://github.com/Vaypron/ChromaPy/wiki/Yeelight-SmartHome-Object)
